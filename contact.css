@@ -1,0 +1,130 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: rgb(241, 241, 241); ;
+}
+header{
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 25px;
+    position: sticky;
+    background-color: white;
+    left: 0;
+    top: 0;
+}
+main{
+    z-index: 1;
+}
+.navbar{
+    display:flex;
+    align-items: center;
+}   
+.lists{
+    display: flex;
+    gap: 40px;
+}
+a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.lists li {
+    list-style: none;
+}
+
+.contact{
+    align-items: start;
+    padding: 50px;
+    background-color: white;
+    width: 200px;
+    text-align: left;
+    height: 250px;
+    border-radius: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.Available{
+    background-color: white;
+    height: 90px;
+    width: 200px;
+    padding: 50px;
+    text-align: left;
+    border-radius: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    margin-top: 50px;
+}
+.details{
+    background-color: white;
+    height: 520px;
+    width: 800px;
+    padding: 50px;
+    text-align: left;
+    border-radius: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    flex-wrap: wrap;
+}
+.text{
+    margin-top: 50px;
+    text-align: center;
+}
+.Box{
+    margin: auto;
+    margin-top: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px; 
+    width: 1000px;           
+}
+.left{
+    display: flex;
+    flex-direction: column;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.fill{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+label{
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+input{
+    padding: 12px;
+    border: 1px solid black;
+    border-radius: 8px;
+}
+textarea{
+    padding: 12px;
+    border: 1px solid black;
+    border-radius: 8px;
+    height: 90px;
+}
+botton{
+   background-color: black;
+  color: white;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease; 
+}
+button:hover {
+  background-color: #cbcbcb;
+  cursor: pointer;
+}
+footer{
+    color: white;
+    text-align: center;
+    padding: 40px;
+    background-color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 50px;
+}

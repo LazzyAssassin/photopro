@@ -1,0 +1,140 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: rgb(241, 241, 241); ;
+}
+header{
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 25px;
+    position: sticky;
+    background-color: white;
+    left: 0;
+    top: 0;
+}
+main{
+    z-index: 1;
+    
+}
+.navbar{
+    display:flex;
+    align-items: center;
+}   
+.lists{
+    display: flex;
+    gap: 40px;
+}
+a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.lists li {
+    list-style: none;
+}
+.top{
+    text-align: center;
+    text-align: center;
+    color:black;
+    font-size: xx-large;
+    line-height: 50px;
+}
+.top h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.top p{
+    font-size: medium;
+    color: gray;
+}
+.abt{
+    height: 700px;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    width:900px;
+    padding: auto;
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+    border-radius: 25px;
+}
+.abt img{
+    height: 600px;
+    width:500px;
+    object-fit: cover;
+    border-radius: 25px 0px 0px 0px;
+}
+.aptdiv{
+    padding: 60px;
+}
+.aptdiv h1{
+    padding-bottom: 20px;
+}
+.aptdiv p{
+    line-height: 20px;
+}
+.boxes{
+    display: flex;
+    padding: 0px 200px;
+}
+.box1 h3{
+    font-size: x-large;
+}
+.box1 h4{
+    font-size: large;
+}
+.box1 p{
+    font-size: medium;
+    color: gray;
+}
+.box1{
+    width: 300px;
+    padding: 50px;
+    background-color: white;
+    height: 200px;
+    margin: auto;
+    margin-top: 50px;
+    border-radius: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    cursor: pointer;
+}
+.box1:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    box-shadow:4px 4px 10px rgba(0,0,0,0.3); ;
+}
+
+.box2 h3{
+    font-size: x-large;
+}
+.box2 ul{
+    font-size: large
+}
+.box2{
+    width: 300px;
+    padding: 50px;
+    background-color: white;
+    height: 200px;
+    margin: auto;
+    margin-top: 50px;
+    border-radius: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.box2:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    box-shadow:4px 4px 10px rgba(0,0,0,0.3); ;
+}
+
+.box2 ul{
+    line-height: 30px;
+}
+footer{
+    color: white;
+    text-align: center;
+    padding: 40px;
+    background-color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 50px;
+}

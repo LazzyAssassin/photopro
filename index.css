@@ -1,0 +1,177 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+header{
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 25px;
+    position: sticky;
+    background-color: white;
+    left: 0;
+    top: 0;
+}
+main{
+    z-index: 1;
+}
+.navbar{
+    display:flex;
+    align-items: center;
+}   
+.lists{
+    display: flex;
+    gap: 40px;
+}
+a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.lists li {
+    list-style: none;
+}
+.bg{
+    background-image: url(/bgphotographer.jpg);
+    background-position: center;
+    background-attachment:scroll;
+    background-size: cover;
+    height: 600px;
+    background-repeat: no-repeat;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: darken;
+}
+#bgtext{
+    text-align: center;
+    color: rgb(255, 255, 255);
+    padding: 259px;
+    font-size: xx-large;
+    font-weight: 600;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 70px; 
+}
+#bgtext button {
+    border: none;
+    padding: 1%;
+    border-radius: 12px
+}
+#bgtext button:hover{
+    background-color: rgb(175, 175, 175);
+    cursor: pointer;
+    transform: scale(1.05);
+}
+#bgtext button:active{
+    background-color: black;
+    color: white;
+    
+}
+#Featured{
+    text-align: center;
+    padding: 4%;
+    line-height: 40px;
+}
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    justify-content: center;
+}
+.card{
+    background-color: white;
+    border-radius: 9px;
+    width: 360px;
+    overflow: hidden;
+    border-radius: 12px;
+    text-align: center;
+    position: relative;
+    cursor: pointer;
+    
+}
+.card:hover img {
+    transform: scale(1.05);
+}
+.card img {
+    object-fit: cover;
+    width: 100%;
+    height: 400px;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+.overlay{
+    position:absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.card:hover .overlay{
+    opacity: 1;
+}
+.overlay h3{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.overlay p{
+    font-size: 16px;
+    text-align: center;
+    padding: 0 20px;
+}
+#view {
+    color: black;
+    text-align: center;
+    margin-top: 50px;
+}
+#view a:hover{
+    cursor: pointer;
+    color: gray;
+}
+.boxes{
+    margin-top: 40px;
+    padding: 50px;
+    text-align: center;
+    background-color: rgb(241, 241, 241);
+    height: 320px;
+}
+#foot{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+#foot h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#foot h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#foot p{
+    color: rgb(108, 108, 108);
+}
+.box{
+    margin-top: 30px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 40px;
+    height: 100px;
+    width: 300px;
+    text-align: center;
+}
+.box:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    box-shadow:4px 4px 10px rgba(0,0,0,0.3); ;
+}
+footer{
+    color: white;
+    text-align: center;
+    padding: 40px;
+    background-color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+

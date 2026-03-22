@@ -1,0 +1,120 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+header{
+     z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    position: sticky;
+    background: white;
+    left: 0;
+    top: 0;
+}
+main{
+    z-index: 1;
+}
+.navbar{
+    display:flex;
+    align-items: center;
+}   
+.lists{
+    display: flex;
+    gap: 40px;
+}
+a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.lists li {
+    list-style: none;
+}
+.bg{
+    background-image: url('WhatsApp\ Image\ 2026-03-01\ at\ 10.41.49\ AM.jpeg');
+    background-position: center;
+    background-attachment:scroll;
+    background-size: cover;
+    height: 600px;
+    background-repeat: no-repeat;
+}
+#bgtext{
+    text-align: center;
+    color: rgb(255, 255, 255);
+    padding: 259px;
+    font-size: xx-large;
+    font-weight: 600;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 70px; 
+}
+#bgtext button {
+    border: none;
+    padding: 1%;
+    border-radius: 12px
+    
+}
+#bgtext button:hover{
+    background-color: rgb(175, 175, 175);
+    cursor: pointer;
+    transform: scale(1.05);
+}
+#Featured{
+    text-align: center;
+    padding: 4%;
+    line-height: 40px;
+}
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    justify-content: center;
+}
+.card{
+    background-color: white;
+    border-radius: 9px;
+    width: 250px;
+    overflow: hidden;
+    border-radius: 12px;
+    position: relative;
+    border: 1px solid rgb(175, 175, 175);
+}
+.card:hover  img {
+    transform: scale(1.05);
+    cursor: pointer;
+
+}
+.card img {
+
+ object-fit: cover;
+    width: 100%;
+    height: 400px;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.card:hover .overlay {
+    opacity: 1;
+}
+.overlay h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.overlay p {
+    font-size: 16px;
+    text-align: center;
+    padding: 0 20px;
+}
